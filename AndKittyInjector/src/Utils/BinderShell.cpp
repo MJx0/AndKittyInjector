@@ -6,7 +6,6 @@
 #include <cstring>
 #include <fcntl.h>
 #include <linux/android/binder.h>
-#include <KittyUtils.hpp>
 #include <sys/system_properties.h>
 #include <sys/ioctl.h>
 #include <sys/mman.h>
